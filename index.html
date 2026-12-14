@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Pulsequay • Booth Arcade</title>
+    <link rel="stylesheet" href="arena.css">
+    <script defer src="pulse.js"></script>
+</head>
+<body>
+<main>
+    <header><span><i>///</i> BOOTH ARCADE</span><span>BEST <b id="best">0</b></span></header>
+    <h1>PULSE<em>QUAY</em></h1>
+    <p>Catch each pulse as it crosses the white line.</p>
+    <section aria-label="Round stats"><span>SCORE <strong id="score">0</strong></span><span>TIME <strong
+            id="time">30.0</strong></span><span>STREAK <strong id="chain">0</strong></span></section>
+    <div class="track">
+        <div id="bar"></div>
+    </div>
+    <div class="field">
+        <div id="harbor" aria-hidden="true">
+            <div class="line"></div>
+        </div>
+        <div id="feedback" role="status">Three lanes · One beat</div>
+    </div>
+    <div id="pads">
+        <button disabled>A</button>
+        <button disabled>S</button>
+        <button disabled>D</button>
+    </div>
+    <button id="start">START ROUND <span>↵</span></button>
+    <footer>Tap a pad or press A / S / D · A miss breaks your streak</footer>
+</main>
+</body>
+</html>
